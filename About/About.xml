@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Universe Station Shop Quantity Input</name>
+  <author>Kingddon</author>
+  <packageId>kingddon.universe.stationshopquantityinput</packageId>
+  <modVersion>1.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>patrickschwarzer.universe</packageId>
+      <displayName>Universe: Interplanetary Exploration</displayName>
+    </li>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>patrickschwarzer.universe</li>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <description>Adds a numeric quantity editor to Universe station shops. Click the selected item's quantity to enter an amount, limited to current available stock or inventory.</description>
+</ModMetaData>

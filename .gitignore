@@ -1,0 +1,5 @@
+.vs/
+Source/bin/
+Source/obj/
+*.pdb
+*.deps.json
