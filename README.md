@@ -42,6 +42,10 @@ The project does not redistribute RimWorld, Universe, or Harmony assemblies.
 
 This add-on patches a private method and reads private fields in Universe's station shop UI. A Universe update may change those internals and require an add-on update. If the patch cannot find the expected members, it reports an error in the RimWorld log.
 
-## Credits and license
+## Credits
 
-See [CREDITS.md](CREDITS.md). No license has been selected yet; until a license is added, all rights remain with the respective copyright holders.
+See [CREDITS.md](CREDITS.md) for attribution and dependency details.
+
+## License
+
+The original code, documentation, and artwork in this add-on are licensed under the [MIT License](LICENSE). You may use, modify, and redistribute them, including commercially, provided you retain the copyright and license notice. RimWorld, Universe, Harmony, and their assets are separate works and are not covered by this license.
